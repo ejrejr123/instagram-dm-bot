@@ -1,0 +1,15 @@
+{
+  "name": "instagram-comment-dm-bot",
+  "version": "1.0.0",
+  "description": "댓글 키워드 트리거 시 Instagram Private Reply API로 DM 자동발송",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "@anthropic-ai/sdk": "^0.27.0"
+  }
+}

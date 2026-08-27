@@ -1,0 +1,10 @@
+[
+  {
+    "keyword": "정보",
+    "message": "안녕하세요! 요청하신 정보 안내드립니다: https://example.com"
+  },
+  {
+    "keyword": "가격",
+    "message": "가격표는 여기서 확인하실 수 있어요: https://example.com/price"
+  }
+]
